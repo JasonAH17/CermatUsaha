@@ -74,6 +74,15 @@ src/utils/            format rupiah, PDF, OCR, lampiran file, terbilang
 src/styles/           CSS per bagian
 ```
 
+## Cara menghitung uang
+
+Aplikasi membedakan beberapa angka yang sering dikira sama, jadi angka di beberapa layar bisa berbeda walau semuanya benar:
+
+- **Penjualan (omzet)** = nilai barang yang terjual.
+- **Uang masuk (kas)** = uang yang benar-benar diterima. Transaksi baru selalu lunas, tapi transaksi lama dari versi sebelumnya bisa saja baru dibayar sebagian (misalnya jual Rp 750.000, dibayar Rp 400.000: penjualan +Rp 750.000, uang masuk +Rp 400.000).
+- **Laba/rugi** = penjualan dikurangi modal barang dan biaya, berbeda dengan **uang di kas**.
+- **Modal barang terjual** memakai harga beli saat jualan dicatat, jadi laba bulan lalu tidak berubah kalau harga beli barang diubah kemudian. Jualan lama yang belum menyimpan harga beli memakai harga beli barang saat ini.
+
 ## Catatan prototype
 
 - Data dan akun disimpan di browser (localStorage) pada perangkat masing-masing, belum ada server database.

@@ -3,6 +3,7 @@ import { getAll, getProfil, setProfil } from '../data/store.js';
 import { seedDemo } from '../data/seed.js';
 import { currentUser } from '../data/auth.js';
 import { esc } from './fields.js';
+import { logoSvg } from './logo.js';
 
 // Panduan ditandai per akun, jadi akun baru di perangkat yang sama tetap melihatnya
 const key = () => `cermatusaha:tutorial:v1:${currentUser()?.id}`;
@@ -50,7 +51,7 @@ export function openTutorial() {
   root.setAttribute('aria-label', 'Panduan singkat');
   root.innerHTML = `
     <div class="tut-top">
-      <span class="tut-brand"><span class="icon">show_chart</span>CermatUsaha</span>
+      <span class="tut-brand">${logoSvg(32)}CermatUsaha</span>
       <button type="button" class="tut-skip" data-skip>Lewati</button>
     </div>
     <div class="tut-track">

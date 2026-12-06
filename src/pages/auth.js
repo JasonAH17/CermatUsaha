@@ -8,6 +8,7 @@ import { openSheet } from '../components/sheet.js';
 import { toast } from '../components/toast.js';
 import { maybeShowTutorial } from '../components/tutorial.js';
 import { esc, invalid, textField } from '../components/fields.js';
+import { logoSvg } from '../components/logo.js';
 
 const MIN_SANDI = 8;
 
@@ -37,7 +38,7 @@ function layout(mode) {
   return `
     <div class="auth">
       <div class="auth-brand">
-        <span class="auth-logo"><span class="icon">show_chart</span></span>
+        ${logoSvg(40)}
         <strong>CermatUsaha</strong>
       </div>
 
